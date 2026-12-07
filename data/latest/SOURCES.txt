@@ -1,13 +1,13 @@
-Instantané du 2026-11-30 17:02 UTC
+Instantané du 2026-12-07 17:10 UTC
 Page de téléchargement lue, 11 liens .txt trouvés
-OK CIS_CIP_Dispo_Spec.txt 158130 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CIP_Dispo_Spec.txt
-OK CIS_CIP_bdpm.txt 4147922 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CIP_bdpm.txt
-OK CIS_COMPO_bdpm.txt 2720142 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt
-OK CIS_CPD_bdpm.txt 1335040 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CPD_bdpm.txt
-OK CIS_GENER_bdpm.txt 1220713 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_GENER_bdpm.txt
-OK CIS_HAS_ASMR_bdpm.txt 4622428 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_HAS_ASMR_bdpm.txt
-OK CIS_HAS_SMR_bdpm.txt 4615538 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_HAS_SMR_bdpm.txt
-OK CIS_InfoImportantes.txt 4528846 octets https://base-donnees-publique.medicaments.gouv.fr/download/CIS_InfoImportantes.txt
+OK CIS_CIP_Dispo_Spec.txt 155535 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CIP_Dispo_Spec.txt
+OK CIS_CIP_bdpm.txt 4161964 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CIP_bdpm.txt
+OK CIS_COMPO_bdpm.txt 2724516 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_COMPO_bdpm.txt
+OK CIS_CPD_bdpm.txt 1339525 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_CPD_bdpm.txt
+OK CIS_GENER_bdpm.txt 1218695 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_GENER_bdpm.txt
+OK CIS_HAS_ASMR_bdpm.txt 4634291 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_HAS_ASMR_bdpm.txt
+OK CIS_HAS_SMR_bdpm.txt 4625384 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_HAS_SMR_bdpm.txt
+OK CIS_InfoImportantes.txt 4574979 octets https://base-donnees-publique.medicaments.gouv.fr/download/CIS_InfoImportantes.txt
 OK CIS_MITM.txt 1618769 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_MITM.txt
-OK CIS_bdpm.txt 3167022 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt
-OK HAS_LiensPageCT_bdpm.txt 518890 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/HAS_LiensPageCT_bdpm.txt
+OK CIS_bdpm.txt 3174121 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/CIS_bdpm.txt
+OK HAS_LiensPageCT_bdpm.txt 519990 octets https://base-donnees-publique.medicaments.gouv.fr/download/file/HAS_LiensPageCT_bdpm.txt
