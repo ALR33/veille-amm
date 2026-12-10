@@ -1,0 +1,37 @@
+name: Open Medic
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/open-medic.yml"
+      - "tools/open_medic.py"
+
+permissions:
+  contents: write
+
+jobs:
+  telecharger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pandas
+      - name: Télécharger et agréger Open Medic
+        run: python tools/open_medic.py
+      - name: Enregistrer
+        run: |
+          git config user.name "veille-bdpm"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/medic
+          if git diff --cached --quiet; then
+            echo "Aucun changement"
+          else
+            git commit -m "Open Medic agrégé par CIP13"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
