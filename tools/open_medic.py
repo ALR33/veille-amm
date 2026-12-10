@@ -1,7 +1,7 @@
 """Télécharge la dernière base Open Medic (Assurance Maladie, data.gouv.fr)
 et l'agrège par présentation (CIP13) : boîtes, base de remboursement, montant remboursé.
 Données publiques, licence ouverte. Sortie : data/medic/open_medic_<année>_cip13.csv"""
-import io, json, re, sys, zipfile, gzip, pathlib, urllib.request
+import io, json, re, sys, zipfile, gzip, pathlib, urllib.request, urllib.parse
 import pandas as pd
 
 API = "https://www.data.gouv.fr/api/1/datasets/566e964188ee3875beaf0bf5/"
@@ -32,6 +32,17 @@ url = r["url"]
 print("Ressource retenue", year, r.get("title"), url)
 raw = get(url)
 print("Taille", len(raw))
+if raw.lstrip()[:1] == b"<":
+    html = raw.decode("latin-1", "ignore")
+    links = re.findall(r'href=["\']([^"\']+)["\']', html, re.I)
+    print("Liens de la page", links)
+    files = [l for l in links if re.search(r"\.(zip|csv|gz)", l, re.I) or "download_file" in l.lower()]
+    if not files:
+        print(html[:1500]); sys.exit(1)
+    target = urllib.parse.urljoin(url, files[0].replace("&amp;", "&"))
+    print("Fichier", target)
+    raw = get(target)
+    print("Taille", len(raw))
 
 def open_stream(raw, url):
     if raw[:2] == b"PK":
