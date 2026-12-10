@@ -67,7 +67,12 @@ for chunk in pd.read_csv(stream, sep=sep, encoding="latin-1", dtype=str, chunksi
     nums = [cols[k] for k in ("boites", "rem", "bse") if k in cols]
     df = chunk[[c_cip] + labs + nums].copy()
     for c in nums:
-        df[c] = pd.to_numeric(df[c].str.replace(" ", "").str.replace(",", "."), errors="coerce").fillna(0)
+        x = df[c].fillna("").str.replace(" ", "", regex=False).str.replace("\u00a0", "", regex=False)
+        comma = x.str.contains(",", regex=False)
+        x = x.where(~comma, x.str.replace(".", "", regex=False).str.replace(",", ".", regex=False))
+        df[c] = pd.to_numeric(x, errors="coerce").fillna(0)
+        bad = (pd.to_numeric(x, errors="coerce").isna() & (x != "")).sum()
+        if bad: print("Valeurs illisibles", c, bad, x[pd.to_numeric(x, errors="coerce").isna() & (x != "")].head(3).tolist())
     num_parts.append(df.groupby(c_cip)[nums].sum())
     if labs:
         lab_parts.append(df.groupby(c_cip)[labs].first())
