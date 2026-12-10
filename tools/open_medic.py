@@ -20,8 +20,8 @@ for r in res:
     t, u = r.get("title", ""), r.get("url", "")
     lines.append(f"{t} | {r.get('format')} | {r.get('filesize')} | {u}")
     s = f"{t} {u}"
-    m = re.search(r"OPEN_MEDIC_(20\d\d)", s, re.I)
-    if m and not re.search(r"NB_|ATC\d|_SPE|PHMEV", s, re.I):
+    m = re.search(r"Open ?Medic ?(20\d\d)", t, re.I)
+    if m and "Base_Complete" in u:
         cands.append((int(m.group(1)), r))
 (OUT / "resources.txt").write_text("\n".join(lines), encoding="utf-8")
 print("\n".join(lines))
@@ -36,9 +36,10 @@ print("Taille", len(raw))
 def open_stream(raw, url):
     if raw[:2] == b"PK":
         z = zipfile.ZipFile(io.BytesIO(raw))
-        name = [n for n in z.namelist() if n.lower().endswith((".csv", ".txt"))][0]
-        print("Fichier dans l'archive", name)
-        return z.open(name)
+        names = z.namelist(); print("Archive", names)
+        name = sorted(names, key=lambda n: z.getinfo(n).file_size)[-1]
+        f = z.open(name)
+        return gzip.GzipFile(fileobj=f) if name.lower().endswith(".gz") else f
     if raw[:2] == b"\x1f\x8b":
         return gzip.GzipFile(fileobj=io.BytesIO(raw))
     return io.BytesIO(raw)
