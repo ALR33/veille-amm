@@ -1,0 +1,85 @@
+Open Medic 2025 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2025
+2025 ATC1 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2025_ATC1
+2025 ATC2 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2025_ATC2
+2025 ATC3 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2025_ATC3
+2025 ATC4 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2025_ATC4
+2025 ATC5 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2025_ATC5
+2025 CIP13 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2025_CIP13
+Descriptif Open Medic | xlsx | None | https://www.assurance-maladie.ameli.fr/content/descriptif-des-variables-de-la-serie-open-medic
+Open Medic 2024 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2024
+2024 ATC1 | None | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2024_ATC1
+2024 ATC2 | None | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2024_ATC2
+2024 ATC3 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2024_ATC3
+2024 ATC4 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2024_ATC4
+2024 ATC5 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2024_ATC5
+2024 CIP13 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2024_CIP13
+Open Medic 2023 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2023
+2023 ATC1 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2023_ATC1
+2023 ATC2 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2023_ATC2
+2023 ATC3 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2023_ATC3
+2023 ATC4 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2023_ATC4
+2023 ATC5 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2023_ATC5
+2023 CIP13 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2023_CIP13
+Open Medic 2022 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2022
+2022 ATC1 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2022_ATC1
+2022 ATC2 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2022_ATC2
+2022 ATC3 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2022_ATC3
+2022 ATC4 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2022_ATC4
+2022 ATC5 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2022_ATC5
+2022 CIP13 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2022_CIP13
+Open Medic 2021 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2021
+2021 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2021_ATC1
+2021 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2021_ATC2
+2021 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2021_ATC3
+2021 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2021_ATC4
+2021 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2021_ATC5
+2021 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2021_CIP13
+Open Medic 2020 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2020
+2020 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2020_ATC1
+2020 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2020_ATC2
+2020 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2020_ATC3
+2020 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2020_ATC4
+2020 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2020_ATC5
+2020 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2020_CIP13
+Open Medic 2019 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2019
+Open Medic 2018 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2018
+Open Medic2017 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2017
+Open Medic2016 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2016
+Open Medic 2015 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2015
+Open Medic 2014 | csv | None | https://open-data-assurance-maladie.ameli.fr/medicaments/download.php?Dir_Rep=Open_MEDIC_Base_Complete&Annee=2014
+2019 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2019_ATC1
+2019 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2019_ATC2
+2019 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2019_ATC3
+2019 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2019_ATC4
+2019 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2019_ATC5
+2019 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2019_CIP13
+2018 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2018_ATC1
+2018 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2018_ATC2
+2018 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2018_ATC3
+2018 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2018_ATC4
+2018 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2018_ATC5
+2018 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2018_CIP13
+2017 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2017_ATC1
+2017 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2017_ATC2
+2017 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2017_ATC3
+2017 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2017_ATC4
+2017 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2017_ATC5
+2017 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2017_CIP13
+2016 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2016_ATC1
+2016 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2016_ATC2
+2016 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2016_ATC3
+2016 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2016_ATC4
+2016 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2016_ATC5
+2016 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2016_CIP13
+2015 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2015_ATC1
+2015 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2015_ATC2
+2015 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2015_ATC3
+2015 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2015_ATC4
+2015 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2015_ATC5
+2015 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2015_CIP13
+2014 ATC1 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2014_ATC1
+2014 ATC2 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2014_ATC2
+2014 ATC3 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2014_ATC3
+2014 ATC4 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2014_ATC4
+2014 ATC5 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2014_ATC5
+2014 CIP13 | csv | None | http://open-data-assurance-maladie.ameli.fr/medicaments/download2.php?Dir_Rep=2014_CIP13
