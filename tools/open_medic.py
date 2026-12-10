@@ -24,6 +24,7 @@ for r in res:
     if m and not re.search(r"NB_|ATC\d|_SPE|PHMEV", s, re.I):
         cands.append((int(m.group(1)), r))
 (OUT / "resources.txt").write_text("\n".join(lines), encoding="utf-8")
+print("\n".join(lines))
 if not cands:
     print("Aucune ressource OPEN_MEDIC_<année> trouvée"); sys.exit(1)
 year, r = sorted(cands, key=lambda x: x[0])[-1]
