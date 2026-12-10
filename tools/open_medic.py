@@ -46,17 +46,21 @@ stream = open_stream(raw, url)
 head = stream.read(4000).decode("latin-1"); print("Entête", head.splitlines()[0][:300])
 stream = open_stream(raw, url)
 sep = ";" if head.count(";") > head.count(",") else ","
-agg = None
+num_parts, lab_parts = [], []
 for chunk in pd.read_csv(stream, sep=sep, encoding="latin-1", dtype=str, chunksize=500000):
     cols = {c.lower(): c for c in chunk.columns}
-    c_cip = cols.get("cip13"); c_lib = cols.get("l_cip13"); c_atc = cols.get("atc5")
-    nums = {k: cols[k] for k in ("boites", "rem", "bse") if k in cols}
-    df = chunk[[c_cip] + ([c_lib] if c_lib else []) + ([c_atc] if c_atc else []) + list(nums.values())].copy()
-    for k, c in nums.items():
+    c_cip = cols.get("cip13")
+    labs = [cols[k] for k in ("l_cip13", "atc5", "l_atc5") if k in cols]
+    nums = [cols[k] for k in ("boites", "rem", "bse") if k in cols]
+    df = chunk[[c_cip] + labs + nums].copy()
+    for c in nums:
         df[c] = pd.to_numeric(df[c].str.replace(" ", "").str.replace(",", "."), errors="coerce").fillna(0)
-    g = df.groupby(c_cip).agg({**{c: "sum" for c in nums.values()},
-                               **({c_lib: "first"} if c_lib else {}), **({c_atc: "first"} if c_atc else {})})
-    agg = g if agg is None else agg.add(g[list(nums.values())], fill_value=0).combine_first(g)
+    num_parts.append(df.groupby(c_cip)[nums].sum())
+    if labs:
+        lab_parts.append(df.groupby(c_cip)[labs].first())
+agg = pd.concat(num_parts).groupby(level=0).sum()
+if lab_parts:
+    agg = agg.join(pd.concat(lab_parts).groupby(level=0).first())
 agg = agg.reset_index()
 agg.columns = [c.lower() for c in agg.columns]
 agg.to_csv(OUT / f"open_medic_{year}_cip13.csv", index=False, encoding="utf-8")
